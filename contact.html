@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | PrepWise</title>
+
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+
+        <nav>
+
+            <h1 class="logo">PrepWise</h1>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="practice.html">Practice</a></li>
+
+                <li><a href="quiz.html">Quiz</a></li>
+
+                <li><a href="resources.html">Resources</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Contact Form -->
+
+    <section class="contact-section">
+
+        <div class="form-box">
+
+            <h2>Feedback Form</h2>
+
+            <form id="feedbackForm">
+
+                <input 
+                    type="text" 
+                    id="name" 
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <input 
+                    type="email" 
+                    id="email" 
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <textarea 
+                    id="message" 
+                    placeholder="Write your feedback"
+                    rows="5"
+                ></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+            <p id="successMessage"></p>
+
+        </div>
+
+    </section>
+    <script src="js/contact.js"></script>
+</body>
+</html>
